@@ -6,20 +6,41 @@ OPPO / 一加 / 真我 高通机型的 splash 分区开机画面合集，按主�
 
 ## 发布列表
 
-每个 Release 对应一套主题，附带该主题替换后的开机 logo 与 fastboot 画面截图，文件名标注主题与分辨率。
+每个 Release 对应一套主题，附件直接提供各机型的 `splash.img`，文件名标明品牌与型号（如 `oneplus13t.splash.img`），并附带替换后的开机 logo 与 fastboot 画面截图。
 
 | 主题 | 版本 | 支持机型 | 发布页 |
 | --- | --- | --- | --- |
 | 户山香澄第一屏 | v1.0.0 | 20 款 OPPO / 一加 / 真我 高通机型 | [v1.0.0](../../releases/tag/v1.0.0) |
 
-- v1.0.0 套件附件：`kasumi-splash-all-devices-v1.0.0.zip`，包含 20 个机型目录（各含 `splash.img`）以及 `使用说明.txt`、`版权说明.txt`、`manifest.json`、`SHA256SUMS.txt`
-- SHA256：`726bcec0cc9911a765914a22ce2a2ed757e1c285ad811ca620306eb03079937b`
+v1.0.0 附件文件名：
+
+| 文件 | 机型 |
+| --- | --- |
+| `oppofindx7ultra.splash.img` | OPPO FindX7Ultra |
+| `oppofindx8ultra.splash.img` | OPPO FindX8ultra |
+| `oneplus11.splash.img` | 一加11 |
+| `oneplus12.splash.img` | 一加12 |
+| `oneplus13t.splash.img` | 一加13T |
+| `oneplus13.splash.img` | 一加13 |
+| `oneplus15t.splash.img` | 一加15T |
+| `oneplus15.splash.img` | 一加15 |
+| `oneplus16.splash.img` | 一加16 |
+| `oneplusace3pro.splash.img` | 一加ace3Pro |
+| `oneplusace3.splash.img` | 一加ace3 |
+| `oneplusace5pro.splash.img` | 一加ace5Pro |
+| `oneplusace5.splash.img` | 一加ace5 |
+| `oneplusace6t.splash.img` | 一加ace6T |
+| `oneplusace6.splash.img` | 一加ace6 |
+| `oneplusturbo6.splash.img` | 一加turbo6 |
+| `realmegt7pro.splash.img` | 真我GT7Pro |
+| `realmegt8pro.splash.img` | 真我GT8Pro |
+| `realmegt8.splash.img` | 真我GT8 |
+| `realmeneo8.splash.img` | 真我neo8 |
 
 ## 适配说明
 
 - 每套按各机型原厂 `splash.img` 生成，等比缩放、居中裁切，不拉伸。
 - 只替换 `boot`（开机 logo）与 `fastboot` 画面，其余槽位保持原厂。
-- v1.0.0 支持机型：OPPO Find X7 Ultra、Find X8 Ultra；一加 11、12、13、13T、15、15T、16、Ace 3、Ace 3 Pro、Ace 5、Ace 5 Pro、Ace 6、Ace 6T、Turbo 6；真我 GT7 Pro、GT8、GT8 Pro、Neo8。
 
 ## 刷前注意
 

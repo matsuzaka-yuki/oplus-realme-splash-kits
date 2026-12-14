@@ -6,20 +6,41 @@ Splash partition boot artwork collection for OPPO / OnePlus / Realme Qualcomm de
 
 ## Releases
 
-Each release is one theme and includes screenshots of the replaced boot logo and fastboot screen; file names state the theme and resolution.
+Each release is one theme. Its assets are the per-device `splash.img` files, named by brand and model (e.g. `oneplus13t.splash.img`), plus screenshots of the replaced boot logo and fastboot screen.
 
 | Theme | Version | Devices | Release |
 | --- | --- | --- | --- |
 | Kasumi Toyama First Screen | v1.0.0 | 20 OPPO / OnePlus / Realme Qualcomm devices | [v1.0.0](../../releases/tag/v1.0.0) |
 
-- v1.0.0 kit attachment: `kasumi-splash-all-devices-v1.0.0.zip`, containing 20 device folders (each with `splash.img`) plus `使用说明.txt`, `版权说明.txt`, `manifest.json`, `SHA256SUMS.txt`
-- SHA256: `726bcec0cc9911a765914a22ce2a2ed757e1c285ad811ca620306eb03079937b`
+v1.0.0 asset files:
+
+| File | Device |
+| --- | --- |
+| `oppofindx7ultra.splash.img` | OPPO FindX7Ultra |
+| `oppofindx8ultra.splash.img` | OPPO FindX8ultra |
+| `oneplus11.splash.img` | OnePlus 11 |
+| `oneplus12.splash.img` | OnePlus 12 |
+| `oneplus13t.splash.img` | OnePlus 13T |
+| `oneplus13.splash.img` | OnePlus 13 |
+| `oneplus15t.splash.img` | OnePlus 15T |
+| `oneplus15.splash.img` | OnePlus 15 |
+| `oneplus16.splash.img` | OnePlus 16 |
+| `oneplusace3pro.splash.img` | OnePlus ace3Pro |
+| `oneplusace3.splash.img` | OnePlus ace3 |
+| `oneplusace5pro.splash.img` | OnePlus ace5Pro |
+| `oneplusace5.splash.img` | OnePlus ace5 |
+| `oneplusace6t.splash.img` | OnePlus ace6T |
+| `oneplusace6.splash.img` | OnePlus ace6 |
+| `oneplusturbo6.splash.img` | OnePlus turbo6 |
+| `realmegt7pro.splash.img` | Realme GT7Pro |
+| `realmegt8pro.splash.img` | Realme GT8Pro |
+| `realmegt8.splash.img` | Realme GT8 |
+| `realmeneo8.splash.img` | Realme neo8 |
 
 ## Adaptation
 
 - Every kit is generated from the device's stock `splash.img` with proportional scaling and center cropping, no stretching.
 - Only `boot` (boot logo) and `fastboot` are replaced; all other slots stay stock.
-- v1.0.0 devices: OPPO Find X7 Ultra, Find X8 Ultra; OnePlus 11, 12, 13, 13T, 15, 15T, 16, Ace 3, Ace 3 Pro, Ace 5, Ace 5 Pro, Ace 6, Ace 6T, Turbo 6; Realme GT7 Pro, GT8, GT8 Pro, Neo8.
 
 ## Before flashing
 
