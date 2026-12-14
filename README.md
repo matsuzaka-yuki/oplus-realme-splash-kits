@@ -12,6 +12,9 @@ OPPO / 一加 / 真我 高通机型的 splash 分区开机画面合集，按主�
 | --- | --- | --- | --- |
 | 户山香澄第一屏 | v1.0.0 | 20 款 OPPO / 一加 / 真我 高通机型 | [v1.0.0](../../releases/tag/v1.0.0) |
 
+- v1.0.0 套件附件：`kasumi-splash-all-devices-v1.0.0.zip`，包含 20 个机型目录（各含 `splash.img`）以及 `使用说明.txt`、`版权说明.txt`、`manifest.json`、`SHA256SUMS.txt`
+- SHA256：`726bcec0cc9911a765914a22ce2a2ed757e1c285ad811ca620306eb03079937b`
+
 ## 适配说明
 
 - 每套按各机型原厂 `splash.img` 生成，等比缩放、居中裁切，不拉伸。

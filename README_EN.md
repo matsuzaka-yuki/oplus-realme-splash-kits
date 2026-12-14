@@ -12,6 +12,9 @@ Each release is one theme and includes screenshots of the replaced boot logo and
 | --- | --- | --- | --- |
 | Kasumi Toyama First Screen | v1.0.0 | 20 OPPO / OnePlus / Realme Qualcomm devices | [v1.0.0](../../releases/tag/v1.0.0) |
 
+- v1.0.0 kit attachment: `kasumi-splash-all-devices-v1.0.0.zip`, containing 20 device folders (each with `splash.img`) plus `使用说明.txt`, `版权说明.txt`, `manifest.json`, `SHA256SUMS.txt`
+- SHA256: `726bcec0cc9911a765914a22ce2a2ed757e1c285ad811ca620306eb03079937b`
+
 ## Adaptation
 
 - Every kit is generated from the device's stock `splash.img` with proportional scaling and center cropping, no stretching.
