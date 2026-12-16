@@ -11,8 +11,9 @@ Each release is one theme. Its assets are the per-device `splash.img` files, nam
 | Theme | Version | Devices | Release |
 | --- | --- | --- | --- |
 | Kasumi Toyama First Screen | v1.0.0 | 20 OPPO / OnePlus / Realme Qualcomm devices | [v1.0.0](../../releases/tag/v1.0.0) |
+| Naiwa First Screen | v1.1.0 | 20 OPPO / OnePlus / Realme Qualcomm devices | [v1.1.0](../../releases/tag/v1.1.0) |
 
-v1.0.0 asset files:
+Asset files (same naming for every release):
 
 | File | Device |
 | --- | --- |
